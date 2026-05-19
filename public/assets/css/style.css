@@ -1,0 +1,117 @@
+﻿:root {
+    --campus-navy: #0f2d52;
+    --campus-steel: #335c81;
+    --campus-sand: #f3f0e8;
+    --campus-ink: #1f2933;
+    --campus-accent: #8a6d3b;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    color: var(--campus-ink);
+}
+
+.heading-serif {
+    font-family: 'Merriweather', serif;
+}
+
+.bg-campus {
+    min-height: 100vh;
+    background: linear-gradient(140deg, #e7edf6 0%, #f7f4ec 60%, #ece5d8 100%);
+}
+
+.dashboard-bg {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #f9fbff, #eef2f7 45%, #f4efe5 100%);
+}
+
+.campus-navbar {
+    background: linear-gradient(90deg, var(--campus-navy), var(--campus-steel));
+}
+
+.navbar-brand {
+    color: #fff;
+}
+
+.login-card {
+    border-top: 6px solid var(--campus-accent);
+    border-radius: 14px;
+}
+
+.btn-campus {
+    background: var(--campus-navy);
+    border-color: var(--campus-navy);
+    color: #fff;
+}
+
+.btn-campus:hover {
+    background: #0b2340;
+    border-color: #0b2340;
+    color: #fff;
+}
+
+.course-card {
+    border: 1px solid #dde4ee;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #fff;
+}
+
+.schedule-badge {
+    background: #eef3fb;
+    color: #1b406b;
+    border: 1px solid #d2deef;
+    font-size: 0.75rem;
+    margin-left: 0.35rem;
+}
+
+.small-note {
+    color: #6b7280;
+    font-size: 0.85rem;
+}
+
+.stat-card {
+    background: linear-gradient(180deg, #ffffff, #f4f7fc);
+    border: 1px solid #d8e2f0;
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.stat-card small {
+    color: #637487;
+    font-weight: 600;
+}
+
+.stat-card strong {
+    font-size: 1.35rem;
+    color: #1a3555;
+}
+
+.soft-card {
+    border: 1px solid #dde5f0;
+    border-radius: 12px;
+    padding: 0.9rem;
+    background: #fff;
+}
+
+.overview-table thead th {
+    background: #f6f8fc;
+    white-space: nowrap;
+}
+
+.empty-state {
+    border: 1px dashed #cfd8e5;
+    border-radius: 10px;
+    padding: 0.85rem;
+    text-align: center;
+    color: #5b6675;
+    background: #fbfcfe;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
